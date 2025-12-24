@@ -1,0 +1,6 @@
+# Requirements untuk Monitoring dan Logging
+prometheus-client
+psutil
+requests
+pandas
+tabulate

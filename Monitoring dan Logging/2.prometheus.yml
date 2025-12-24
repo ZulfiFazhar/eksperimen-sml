@@ -1,0 +1,16 @@
+# Prometheus Configuration File
+# Scrape metrics dari prometheus_exporter.py
+
+global:
+  scrape_interval: 5s # Scrape metrics setiap 5 detik
+  evaluation_interval: 5s
+
+scrape_configs:
+  # Job untuk monitoring ML model metrics
+  - job_name: "ml_model_exporter"
+    static_configs:
+      # Gunakan host.docker.internal untuk akses host machine dari container
+      - targets: ["host.docker.internal:8000"] # prometheus_exporter.py di host
+        labels:
+          service: "credit_scoring_model"
+          environment: "production"

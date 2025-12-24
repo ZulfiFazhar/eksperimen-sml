@@ -2,3 +2,4 @@ pandas
 scikit-learn
 scipy
 joblib
+mlflow==2.19.0

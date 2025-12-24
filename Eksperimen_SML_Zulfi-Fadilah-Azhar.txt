@@ -1,0 +1,37 @@
+https://github.com/ZulfiFazhar/Eksperimen_SML_Zulfi-Fadilah-Azhar
+
+Repository ini memenuhi Kriteria 1 - Advance (4 points):
+
+✅ Basic (2 pts):
+- Notebook eksperimen lengkap dengan EDA dan preprocessing
+- Data loading, eksplorasi, dan transformasi
+
+✅ Skilled (3 pts):
+- File automation: preprocessing/automate_Zulfi-Fadilah-Azhar.py
+- Konversi dari notebook ke script automation
+- CLI interface dengan argparse
+
+✅ Advance (4 pts):
+- GitHub Actions workflow: .github/workflows/preprocess.yaml
+- Auto-trigger pada perubahan file preprocessing
+- Auto-commit hasil preprocessing dengan [skip ci]
+- Upload artifact hasil preprocessing
+
+Struktur Repository:
+Eksperimen_SML_Zulfi-Fadilah-Azhar/
+├── .github/workflows/
+│   └── preprocess.yaml
+├── Credit Score Classification Dataset_raw.csv
+├── preprocessing/
+│   ├── Eksperimen_Zulfi Fadilah Azhar.ipynb
+│   ├── automate_Zulfi-Fadilah-Azhar.py
+│   └── Credit Score Classification Dataset_preprocessing.csv
+├── requirements.txt
+└── .gitignore
+
+Workflow Triggers:
+- Push ke: preprocessing/**, requirements.txt, raw dataset
+- Manual dispatch via GitHub Actions UI
+
+Python Version: 3.12.7
+Dependencies: pandas, scikit-learn, scipy, joblib, mlflow==2.19.0
